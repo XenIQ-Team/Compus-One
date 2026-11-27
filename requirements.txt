@@ -1,0 +1,24 @@
+# CAMPUS ONE — Runtime Python Dependencies (Backend + Desktop)
+# Keep strictly native/CPU-compatible; NEVER include QtWebEngine, Electron, or cloud AI SDKs.
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic[email]>=2.10.0
+pydantic-settings>=2.6.0
+SQLAlchemy>=2.0.35
+alembic>=1.14.0
+argon2-cffi>=23.1.0
+PyJWT>=2.9.0
+cryptography>=43.0.0
+httpx>=0.27.0
+python-multipart>=0.0.12
+aiofiles>=24.1.0
+psutil>=6.0.0
+reportlab>=4.2.0
+PyMuPDF>=1.24.0
+numpy>=2.0.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+pillow>=10.4.0
+PySide6>=6.8.0

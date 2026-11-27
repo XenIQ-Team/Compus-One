@@ -1,0 +1,105 @@
+{
+  "$schema": "https://campusone.local/schemas/design-tokens.v1.json",
+  "authority": "Vercel ui-sdk (web.css) + emil-design-eng",
+  "version": "1.0.0",
+  "colors": {
+    "light": {
+      "background": "#FFFFFF",
+      "foreground": "#0A0A0A",
+      "muted": "#F4F4F4",
+      "muted_foreground": "#6B6B6B",
+      "border": "#E4E4E4",
+      "input_border": "#8C8C8C",
+      "primary": "#0A0A0A",
+      "primary_foreground": "#FFFFFF",
+      "primary_hover": "#262626",
+      "destructive": "#D60020",
+      "destructive_subtle_bg": "#FDF0F2",
+      "destructive_subtle_border": "#F4B3BC",
+      "destructive_subtle_hover": "#FAE2E5",
+      "ring": "#E2E2E2",
+      "ring_border": "#717171",
+      "overlay": "#FFFFFFB3",
+      "success": "#007928",
+      "warning": "#A55E00",
+      "info": "#0061BE"
+    },
+    "dark": {
+      "background": "#0A0A0A",
+      "foreground": "#FAFAFA",
+      "muted": "#1C1C1C",
+      "muted_foreground": "#A0A0A0",
+      "border": "#2A2A2A",
+      "input_border": "#696969",
+      "primary": "#FAFAFA",
+      "primary_foreground": "#0A0A0A",
+      "primary_hover": "#DCDCDC",
+      "destructive": "#FF6B6B",
+      "destructive_subtle_bg": "#241414",
+      "destructive_subtle_border": "#632828",
+      "destructive_subtle_hover": "#331919",
+      "ring": "#363636",
+      "ring_border": "#868686",
+      "overlay": "#000000B3",
+      "success": "#55BE6A",
+      "warning": "#EAAA36",
+      "info": "#52A6F8"
+    }
+  },
+  "spacing": {
+    "unit_px": 4,
+    "unit_dp": 4,
+    "scale": {
+      "1": 4,
+      "1_5": 6,
+      "2": 8,
+      "2_5": 10,
+      "3": 12,
+      "4": 16,
+      "6": 24,
+      "8": 32,
+      "20": 80
+    }
+  },
+  "radii": {
+    "sm": 3,
+    "md": 6,
+    "lg": 9,
+    "pill": 9999
+  },
+  "typography": {
+    "desktop": {
+      "font_sans": "Segoe UI",
+      "font_mono": "Cascadia Mono",
+      "xs_px": 12,
+      "control_px": 13,
+      "heading_px": 16,
+      "title_px": 20,
+      "line_height": 1.5
+    },
+    "android": {
+      "xs_sp": 12,
+      "body_sp": 14,
+      "heading_sp": 16,
+      "title_sp": 20
+    }
+  },
+  "motion": {
+    "easing_out": [0.23, 1.0, 0.32, 1.0],
+    "easing_drawer": [0.32, 0.72, 0.0, 1.0],
+    "durations_ms": {
+      "press": 140,
+      "tooltip": 125,
+      "popover": 180,
+      "dialog": 220,
+      "drawer": 250
+    }
+  },
+  "controls": {
+    "desktop_height_px": 32,
+    "android_touch_target_dp": 48,
+    "textarea_min_height_px": 80,
+    "dialog_max_width_px": 448,
+    "sidebar_width_px": 240
+  }
+}

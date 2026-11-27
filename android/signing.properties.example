@@ -1,0 +1,9 @@
+# CAMPUS ONE Android Release Signing Template
+# Copy to a PRIVATE location outside the repository (or to gitignored android/signing.properties)
+# NEVER commit real passwords or keystores into Git.
+
+storeFile=/path/to/private/campusone-release.jks
+storePassword=REPLACE_WITH_KEYSTORE_PASSWORD
+keyAlias=campusone
+keyPassword=REPLACE_WITH_KEY_PASSWORD
+

@@ -1,0 +1,1 @@
+"""Desktop foundation views."""
